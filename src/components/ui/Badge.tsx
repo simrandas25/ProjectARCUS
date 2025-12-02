@@ -1,5 +1,4 @@
 import { cn } from "../../lib/utils";
-import React from "react";
 import type { HTMLAttributes } from "react";
 
 interface BadgeProps extends HTMLAttributes<HTMLDivElement> {

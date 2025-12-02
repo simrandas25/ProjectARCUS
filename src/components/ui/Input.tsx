@@ -1,5 +1,5 @@
 import { cn } from "../../lib/utils";
-import React, { forwardRef } from "react";
+import { forwardRef } from "react";
 import type { InputHTMLAttributes } from "react";
 
 export interface InputProps extends InputHTMLAttributes<HTMLInputElement> {}
