@@ -1,0 +1,56 @@
+import { cn } from "../../lib/utils";
+import React from "react";
+import type { ReactNode } from "react";
+
+interface CardProps {
+  children: ReactNode;
+  className?: string;
+}
+
+export function Card({ children, className }: CardProps) {
+  return (
+    <div className={cn("rounded-xl border bg-card text-card-foreground shadow-card hover:shadow-card-hover transition-all duration-300", className)}>
+      {children}
+    </div>
+  );
+}
+
+export function CardHeader({ children, className }: CardProps) {
+  return (
+    <div className={cn("flex flex-col space-y-1.5 p-6", className)}>
+      {children}
+    </div>
+  );
+}
+
+export function CardTitle({ children, className }: CardProps) {
+  return (
+    <h3 className={cn("text-2xl font-semibold leading-none tracking-tight text-gray-900", className)}>
+      {children}
+    </h3>
+  );
+}
+
+export function CardDescription({ children, className }: CardProps) {
+  return (
+    <p className={cn("text-sm text-gray-600", className)}>
+      {children}
+    </p>
+  );
+}
+
+export function CardContent({ children, className }: CardProps) {
+  return (
+    <div className={cn("p-6 pt-0 text-gray-900", className)}>
+      {children}
+    </div>
+  );
+}
+
+export function CardFooter({ children, className }: CardProps) {
+  return (
+    <div className={cn("flex items-center p-6 pt-0", className)}>
+      {children}
+    </div>
+  );
+}
